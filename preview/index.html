@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Gizmo · Pet Lab — preview local</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <div class="brand-copy">
+          <h1>GIZMO <span>/ PET LAB</span></h1>
+          <p>Mascota pixel art procedural para Orca y Codex · preview 100% local</p>
+        </div>
+      </div>
+      <div class="top-badges" aria-label="Compatibilidad">
+        <span class="pill pill-accent">30 FPS REAL</span>
+        <span class="pill">SPRITESHEET 8×9</span>
+        <span class="pill">ORCA 1.4.312</span>
+        <span class="pill pill-ok">SIN CDN</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar" aria-label="Estados y controles">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Estados</h2>
+            <span class="hint" id="stateCount"></span>
+          </div>
+          <div class="state-list" id="stateList" role="list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Visualización</h2>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Fondo del escenario</span>
+            <div class="segmented" id="bgControl" role="group" aria-label="Fondo del escenario">
+              <button type="button" data-bg="light">Claro</button>
+              <button type="button" data-bg="dark" class="is-active">Oscuro</button>
+              <button type="button" data-bg="transparent">Transparente</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="field-row">
+              <label class="field-label" for="sizeRange">Tamaño de visualización</label>
+              <output class="mono" id="sizeOut">192 px</output>
+            </div>
+            <input type="range" id="sizeRange" min="60" max="360" step="2" value="192">
+            <div class="preset-row" id="sizePresets" role="group" aria-label="Tamaños predefinidos">
+              <button type="button" data-size="60">60</button>
+              <button type="button" data-size="104">104</button>
+              <button type="button" data-size="180">180</button>
+              <button type="button" data-size="192" class="is-active">192</button>
+              <button type="button" data-size="208">208</button>
+              <button type="button" data-size="360">360</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" id="sheetGridToggle" checked>
+              <span>Cuadrícula del spritesheet 8×9</span>
+            </label>
+            <label class="check">
+              <input type="checkbox" id="pixelGridToggle">
+              <span>Cuadrícula de píxeles lógicos (96×104)</span>
+            </label>
+            <label class="check">
+              <input type="checkbox" id="safeAreaToggle">
+              <span>Margen de seguridad de celda</span>
+            </label>
+          </div>
+
+          <div class="facts">
+            <div><span>Lógico</span><strong>96 × 104</strong></div>
+            <div><span>Export</span><strong>192 × 208</strong></div>
+            <div><span>HD Orca</span><strong>384 × 416</strong></div>
+            <div><span>Paleta</span><strong id="paletteCount">51 colores</strong></div>
+          </div>
+        </section>
+
+        <section class="panel panel-compact">
+          <h2>Atajos</h2>
+          <p class="shortcuts"><kbd>Espacio</kbd> play/pausa · <kbd>←</kbd> <kbd>→</kbd> fotograma · <kbd>R</kbd> reiniciar</p>
+        </section>
+      </aside>
+
+      <!-- CENTER WORKSPACE -->
+      <section class="workspace" aria-label="Escenario de previsualización">
+        <div class="stage-card">
+          <div class="stage-toolbar">
+            <div class="mode-tabs" id="modeTabs" role="tablist" aria-label="Modo de visualización">
+              <button type="button" role="tab" data-mode="smooth" class="is-active">30 FPS</button>
+              <button type="button" role="tab" data-mode="native">Nativo Orca 8×9</button>
+              <button type="button" role="tab" data-mode="orca">Orca Corner</button>
+            </div>
+            <div class="stage-title">
+              <strong id="stageStateLabel">Idle</strong>
+              <span id="stageModeLabel">timeline 30 FPS · 33.333 ms/fotograma</span>
+            </div>
+          </div>
+
+          <div class="stage-wrap" id="stageWrap">
+            <div class="stage bg-dark" id="stage" aria-label="Animación actual">
+              <div class="stage-grid-bg" aria-hidden="true"></div>
+              <canvas id="stageCanvas" width="192" height="208" aria-label="Fotograma actual de Gizmo"></canvas>
+              <div class="pixel-grid-overlay" id="pixelGridOverlay" aria-hidden="true"></div>
+              <div class="safe-area-overlay" id="safeAreaOverlay" aria-hidden="true"></div>
+              <div class="stage-hud stage-hud-left">
+                <span class="hud-chip" id="hudFrame">F 000 / 150</span>
+                <span class="hud-chip" id="hudTime">t 0.000 s</span>
+              </div>
+              <div class="stage-hud stage-hud-right">
+                <span class="hud-chip" id="hudMode">30 FPS</span>
+              </div>
+              <div class="stage-notice" id="stageNotice" hidden></div>
+            </div>
+
+            <!-- ORCA CORNER SIMULATION -->
+            <div class="orca-mock" id="orcaMock" hidden>
+              <div class="orca-titlebar">
+                <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
+                <span class="orca-title">Orca — gizmo-pet</span>
+                <span class="orca-title-right">Settings → Experimental → Pet · ON</span>
+              </div>
+              <div class="orca-body">
+                <div class="orca-side">
+                  <div class="orca-side-title">WORKSPACES</div>
+                  <div class="orca-ws is-active"><span class="ws-dot"></span>gizmo-pet</div>
+                  <div class="orca-ws"><span class="ws-dot"></span>calm-pets</div>
+                  <div class="orca-ws"><span class="ws-dot"></span>docs</div>
+                  <div class="orca-side-title orca-side-title-gap">AGENTES</div>
+                  <div class="orca-agent"><span class="agent-dot dot-work"></span><div><b>gizmo-dev</b><small>working · editando src/</small></div></div>
+                  <div class="orca-agent"><span class="agent-dot dot-wait"></span><div><b>reviewer</b><small>waiting · necesita input</small></div></div>
+                  <div class="orca-agent"><span class="agent-dot dot-done"></span><div><b>qa-runner</b><small>done · tests OK</small></div></div>
+                </div>
+                <div class="orca-main">
+                  <div class="orca-tabs"><span class="tab is-active">agent · gizmo-dev</span><span class="tab">terminal</span><span class="tab">diff</span></div>
+                  <pre class="orca-code" aria-hidden="true"><span class="c-muted">$</span> python scripts/build.py all
+<span class="c-teal">[build]</span> palette
+<span class="c-teal">[build]</span> prototypes A/B/C + comparison sheet
+<span class="c-teal">[build]</span> base character + editable layers
+<span class="c-teal">[build]</span> 30 FPS animations (frames, APNG, WebP, GIF)
+<span class="c-teal">[build]</span> native bundles (standard + HD + Orca 30 FPS) + dist artifacts
+<span class="c-gold">[build]</span> done · 10 estados · 732 fotogramas
+
+<span class="c-muted">agent&gt;</span> validando contrato pet.json…
+<span class="c-ok">✓</span> spritesheet Codex 1536×1872 · 8 columnas × 9 filas
+<span class="c-ok">✓</span> bundle Orca 30 FPS · 150 columnas × 9 filas · 14400×936
+<span class="c-ok">✓</span> transparencia, paleta y duraciones 33/33/34 ms verificadas</pre>
+                  <div class="orca-status">
+                    <span>main</span><span>UTF-8</span><span>Pet: Gizmo · 210 px</span><span class="status-right">Import .codex-pet bundle…</span>
+                  </div>
+                  <div class="orca-pet-anchor" aria-label="Mascota anclada en la esquina inferior derecha de Orca">
+                    <div class="orca-pet-box">
+                      <canvas id="orcaPetCanvas" width="192" height="208" aria-label="Gizmo en la simulación de Orca"></canvas>
+                    </div>
+                  </div>
+                  <div class="orca-pet-label" id="orcaPetLabel">pet overlay · idle</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="transport">
+            <div class="transport-buttons">
+              <button type="button" class="btn btn-primary" id="playBtn" aria-label="Reproducir o pausar">❚❚ Pausa</button>
+              <button type="button" class="btn icon-btn" id="prevBtn" aria-label="Fotograma anterior">◀</button>
+              <button type="button" class="btn icon-btn" id="nextBtn" aria-label="Fotograma siguiente">▶</button>
+              <button type="button" class="btn" id="restartBtn" aria-label="Reiniciar">↺ Reiniciar</button>
+            </div>
+            <div class="timeline-row">
+              <label for="frameRange" class="sr-only">Fotograma</label>
+              <input type="range" id="frameRange" min="0" max="149" value="0" step="1">
+              <div class="frame-readout">
+                <span class="mono" id="frameReadout">F 000 / 150</span>
+                <span class="sep">·</span>
+                <span id="timeReadout">0.000 s</span>
+              </div>
+            </div>
+            <div class="fps-row">
+              <label for="fpsRange" class="field-label">FPS de reproducción</label>
+              <input type="range" id="fpsRange" min="1" max="60" step="1" value="30">
+              <input type="number" id="fpsNumber" min="1" max="60" step="1" value="30" aria-label="FPS numéricos">
+              <span class="hint" id="fpsHint">1–60 · timeline 30 FPS</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="panel filmstrip-panel">
+          <div class="panel-head">
+            <h2>Inspección de fotogramas</h2>
+            <span class="hint" id="filmstripHint">Muestra de fotogramas · haz clic para inspeccionar</span>
+          </div>
+          <div class="filmstrip" id="filmstrip"></div>
+        </section>
+
+        <section class="panel scales-panel">
+          <div class="panel-head">
+            <h2>Comparación de escalas</h2>
+            <span class="hint">Mismo fotograma a tamaño real en CSS px · nearest-neighbor</span>
+          </div>
+          <div class="scale-strip" id="scaleStrip"></div>
+        </section>
+      </section>
+
+      <!-- RIGHT INSPECTOR -->
+      <aside class="inspector" aria-label="Inspector y spritesheet">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Inspector de fotograma</h2>
+            <span class="pill pill-small" id="inspectorMode">30 FPS</span>
+          </div>
+          <p class="state-description" id="stateDescription"></p>
+          <dl class="info-grid">
+            <div><dt>Estado</dt><dd id="infoState">idle</dd></div>
+            <div><dt>Fotograma</dt><dd id="infoFrame">0 / 149</dd></div>
+            <div><dt>Tiempo</dt><dd id="infoTime">0.000 s</dd></div>
+            <div><dt>Duración</dt><dd id="infoDelay">33.33 ms</dd></div>
+            <div><dt>Origen</dt><dd id="infoSource">timeline 30 FPS</dd></div>
+            <div><dt>Celda nativa</dt><dd id="infoCell">fila 0 · col 0</dd></div>
+            <div><dt>Duración del clip</dt><dd id="infoClip">5.000 s · 150 fotogramas</dd></div>
+            <div><dt>FPS efectivos</dt><dd id="infoFps">30.00 FPS</dd></div>
+            <div><dt>Resolución</dt><dd id="infoRes">96×104 → 192×208</dd></div>
+            <div><dt>Orca 1.4.312</dt><dd id="infoOrca">fila seleccionable</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Spritesheet nativo 8×9</h2>
+            <span class="pill pill-small">1536×1872</span>
+          </div>
+          <p class="hint sheet-hint">Filas 0–8 · 8 columnas de 192×208 · celdas no usadas transparentes. Haz clic en una fila para inspeccionarla.</p>
+          <div class="sheet-wrap">
+            <canvas id="sheetCanvas" width="768" height="936" class="sheet-canvas" aria-label="Spritesheet nativo de Gizmo con cuadrícula"></canvas>
+          </div>
+          <div class="sheet-legend">
+            <span><i class="legend-swatch legend-active"></i>celda activa</span>
+            <span><i class="legend-swatch legend-row"></i>fila del estado</span>
+            <span><i class="legend-swatch legend-unused"></i>sin uso / transparente</span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Paleta</h2>
+            <span class="hint">51 colores sRGB · salida exacta</span>
+          </div>
+          <div class="palette-strip" id="paletteStrip"></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>Gizmo Pet Lab · preview local sin dependencias externas</span>
+      <span>Contrato verificado: Orca 1.4.312 · Orca 30 FPS (150×9, 96×104, WebP lossless) · Codex 8×9 192×208</span>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

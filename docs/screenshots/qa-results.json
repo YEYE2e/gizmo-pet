@@ -1,0 +1,199 @@
+{
+  "url": "http://127.0.0.1:8765/preview/",
+  "checks": [
+    {
+      "name": "10 estados listados",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "escenario con píxeles visibles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data.js carga timeline 30 FPS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "paleta de 51 colores renderizada",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cambio a waiting",
+      "ok": true,
+      "detail": "3.000 s · 90 fotogramas"
+    },
+    {
+      "name": "botón pausa cambia a Reproducir",
+      "ok": true,
+      "detail": "▶ Reproducir"
+    },
+    {
+      "name": "avanzar fotograma",
+      "ok": true,
+      "detail": "F 005 / 90 -> F 006 / 90"
+    },
+    {
+      "name": "reiniciar a fotograma 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scrubber a fotograma 45",
+      "ok": true,
+      "detail": "45"
+    },
+    {
+      "name": "FPS 60 aplicado",
+      "ok": true,
+      "detail": "60.00 FPS"
+    },
+    {
+      "name": "duración 16.67 ms a 60 FPS",
+      "ok": true,
+      "detail": "16.67 ms"
+    },
+    {
+      "name": "FPS 1 aplicado",
+      "ok": true,
+      "detail": "1.00 FPS"
+    },
+    {
+      "name": "fondo claro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fondo transparente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tamaño 208 px",
+      "ok": true,
+      "detail": "208px"
+    },
+    {
+      "name": "tamaño 360 px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cuadrícula de píxeles visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "margen de seguridad visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "modo nativo activo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "waiting nativo fila 6",
+      "ok": true,
+      "detail": "fila 6 · col 0"
+    },
+    {
+      "name": "avisos nativos ocultos para waiting",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aviso sleeping sin fila nativa",
+      "ok": true,
+      "detail": "\"Sleeping\" no existe en el contrato nativo 8×9: no hay fila para este estado. Se"
+    },
+    {
+      "name": "sleeping en 30 FPS tiene 180 fotogramas",
+      "ok": true,
+      "detail": "6.000 s · 180 fotogramas"
+    },
+    {
+      "name": "comparación de escalas visible",
+      "ok": true,
+      "detail": "4 escalas"
+    },
+    {
+      "name": "clic en spritesheet selecciona review nativo",
+      "ok": true,
+      "detail": "fila 8 · col 2"
+    },
+    {
+      "name": "simulación Orca visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mascota Orca dibujada",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Orca usa fila 7 (running)",
+      "ok": true,
+      "detail": "fila 7 · col 0"
+    },
+    {
+      "name": "Orca avisa fallback sleeping",
+      "ok": true,
+      "detail": "pet overlay · sleeping no existe en nativo → Orca muestra idle"
+    },
+    {
+      "name": "WebP animado 30fps carga en Chromium (192×208)",
+      "ok": true,
+      "detail": "{\"w\":192,\"h\":208,\"complete\":true}"
+    },
+    {
+      "name": "APNG 30fps carga en Chromium (192×208)",
+      "ok": true,
+      "detail": "{\"w\":192,\"h\":208,\"complete\":true}"
+    },
+    {
+      "name": "APNG todo-en-uno carga en Chromium (192×208)",
+      "ok": true,
+      "detail": "{\"w\":192,\"h\":208,\"complete\":true}"
+    },
+    {
+      "name": "WebP todo-en-uno carga en Chromium (192×208)",
+      "ok": true,
+      "detail": "{\"w\":192,\"h\":208,\"complete\":true}"
+    },
+    {
+      "name": "GIF preview carga en Chromium (460×500)",
+      "ok": true,
+      "detail": "{\"w\":460,\"h\":500,\"complete\":true}"
+    },
+    {
+      "name": "sin errores de consola",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sin excepciones de página",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sin peticiones fallidas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sin respuestas HTTP 4xx/5xx",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+}

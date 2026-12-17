@@ -1,0 +1,1647 @@
+{
+  "summary": {
+    "passed": 211,
+    "failed": 0,
+    "warnings": 0,
+    "total": 211,
+    "ok": true,
+    "animation_stats": {
+      "idle": {
+        "frames": 150,
+        "apng_frames": 150,
+        "apng_total_ms": 5000,
+        "apng_fps": 30.0,
+        "webp_frames": 150,
+        "webp_total_ms": 5000,
+        "webp_fps": 30.0,
+        "gif_frames": 149,
+        "gif_total_ms": 5000
+      },
+      "running": {
+        "frames": 72,
+        "apng_frames": 72,
+        "apng_total_ms": 2400,
+        "apng_fps": 30.0,
+        "webp_frames": 72,
+        "webp_total_ms": 2400,
+        "webp_fps": 30.0,
+        "gif_frames": 72,
+        "gif_total_ms": 2400
+      },
+      "waiting": {
+        "frames": 90,
+        "apng_frames": 90,
+        "apng_total_ms": 3000,
+        "apng_fps": 30.0,
+        "webp_frames": 90,
+        "webp_total_ms": 3000,
+        "webp_fps": 30.0,
+        "gif_frames": 90,
+        "gif_total_ms": 3000
+      },
+      "review": {
+        "frames": 60,
+        "apng_frames": 60,
+        "apng_total_ms": 2000,
+        "apng_fps": 30.0,
+        "webp_frames": 60,
+        "webp_total_ms": 2000,
+        "webp_fps": 30.0,
+        "gif_frames": 56,
+        "gif_total_ms": 2000
+      },
+      "failed": {
+        "frames": 72,
+        "apng_frames": 72,
+        "apng_total_ms": 2400,
+        "apng_fps": 30.0,
+        "webp_frames": 72,
+        "webp_total_ms": 2400,
+        "webp_fps": 30.0,
+        "gif_frames": 48,
+        "gif_total_ms": 2400
+      },
+      "sleeping": {
+        "frames": 180,
+        "apng_frames": 180,
+        "apng_total_ms": 6000,
+        "apng_fps": 30.0,
+        "webp_frames": 180,
+        "webp_total_ms": 6000,
+        "webp_fps": 30.0,
+        "gif_frames": 176,
+        "gif_total_ms": 6000
+      },
+      "waving": {
+        "frames": 36,
+        "apng_frames": 36,
+        "apng_total_ms": 1200,
+        "apng_fps": 30.0,
+        "webp_frames": 36,
+        "webp_total_ms": 1200,
+        "webp_fps": 30.0,
+        "gif_frames": 36,
+        "gif_total_ms": 1200
+      },
+      "jumping": {
+        "frames": 24,
+        "apng_frames": 24,
+        "apng_total_ms": 800,
+        "apng_fps": 30.0,
+        "webp_frames": 24,
+        "webp_total_ms": 800,
+        "webp_fps": 30.0,
+        "gif_frames": 24,
+        "gif_total_ms": 800
+      },
+      "running-right": {
+        "frames": 24,
+        "apng_frames": 24,
+        "apng_total_ms": 800,
+        "apng_fps": 30.0,
+        "webp_frames": 24,
+        "webp_total_ms": 800,
+        "webp_fps": 30.0,
+        "gif_frames": 24,
+        "gif_total_ms": 800
+      },
+      "running-left": {
+        "frames": 24,
+        "apng_frames": 24,
+        "apng_total_ms": 800,
+        "apng_fps": 30.0,
+        "webp_frames": 24,
+        "webp_total_ms": 800,
+        "webp_fps": 30.0,
+        "gif_frames": 24,
+        "gif_total_ms": 800
+      }
+    },
+    "groups": {
+      "assets": {
+        "pass": 16,
+        "fail": 0,
+        "warn": 0
+      },
+      "30fps": {
+        "pass": 116,
+        "fail": 0,
+        "warn": 0
+      },
+      "bundle": {
+        "pass": 39,
+        "fail": 0,
+        "warn": 0
+      },
+      "orca30": {
+        "pass": 16,
+        "fail": 0,
+        "warn": 0
+      },
+      "allstates": {
+        "pass": 9,
+        "fail": 0,
+        "warn": 0
+      },
+      "preview": {
+        "pass": 9,
+        "fail": 0,
+        "warn": 0
+      },
+      "repro": {
+        "pass": 3,
+        "fail": 0,
+        "warn": 0
+      },
+      "upstream": {
+        "pass": 2,
+        "fail": 0,
+        "warn": 0
+      },
+      "deliverables": {
+        "pass": 1,
+        "fail": 0,
+        "warn": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "group": "assets",
+      "name": "paleta en rango 32–64 colores",
+      "ok": true,
+      "detail": "51 colores",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "colores de paleta únicos",
+      "ok": true,
+      "detail": "51 únicos",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "gizmo_palette.json existe",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "gizmo_palette.json coincide con config",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "gizmo_palette.png existe",
+      "ok": true,
+      "detail": "78396 B",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "prototipo prototype_A_classic.png transparente y en paleta",
+      "ok": true,
+      "detail": "bbox=[18, 26, 174, 200] colores=30",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "prototipo prototype_B_chibi.png transparente y en paleta",
+      "ok": true,
+      "detail": "bbox=[18, 24, 174, 200] colores=30",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "prototipo prototype_C_premium.png transparente y en paleta",
+      "ok": true,
+      "detail": "bbox=[18, 22, 174, 200] colores=30",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "hoja comparativa A/B/C",
+      "ok": true,
+      "detail": "(1380, 1000)",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "personaje base gizmo_base_logical.png",
+      "ok": true,
+      "detail": "96×104 bbox=[9, 11, 87, 100]",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "personaje base gizmo_base.png",
+      "ok": true,
+      "detail": "192×208 bbox=[18, 22, 174, 200]",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "personaje base gizmo_base_hd.png",
+      "ok": true,
+      "detail": "384×416 bbox=[36, 44, 348, 400]",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "layers.json existe",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "13 capas editables (lógicas + @2x) transparentes y en paleta",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "hoja de capas editable",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "assets",
+      "name": "base HD = base ×2 nearest-neighbour",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: 150 fotogramas exportados",
+      "ok": true,
+      "detail": "150/150",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=92.0..99.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=0.17% max_step=9.10% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: APNG 150 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=150 total=5000ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: WebP animado 150 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=150 / pil=150 248912B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: GIF preview 149 frames (holds combinados), duración 5000ms",
+      "ok": true,
+      "detail": "n=149/150 total=5000ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: 72 fotogramas exportados",
+      "ok": true,
+      "detail": "72/72",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=93.0..99.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=1.50% max_step=10.98% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: APNG 72 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=72 total=2400ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: WebP animado 72 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=72 / pil=72 117680B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: GIF preview 72 frames (holds combinados), duración 2400ms",
+      "ok": true,
+      "detail": "n=72/72 total=2400ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: 90 fotogramas exportados",
+      "ok": true,
+      "detail": "90/90",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=92.0..94.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=1.18% max_step=6.45% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: APNG 90 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=90 total=3000ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: WebP animado 90 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=90 / pil=90 149348B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: GIF preview 90 frames (holds combinados), duración 3000ms",
+      "ok": true,
+      "detail": "n=90/90 total=3000ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: 60 fotogramas exportados",
+      "ok": true,
+      "detail": "60/60",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: salto/trote con regreso a línea de suelo",
+      "ok": true,
+      "detail": "bottom=192..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=95.0..99.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=0.00% max_step=49.42% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: APNG 60 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=60 total=2000ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: WebP animado 60 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=60 / pil=60 101194B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: GIF preview 56 frames (holds combinados), duración 2000ms",
+      "ok": true,
+      "detail": "n=56/60 total=2000ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "review: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: 72 fotogramas exportados",
+      "ok": true,
+      "detail": "72/72",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=94.0..97.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=0.00% max_step=27.42% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: APNG 72 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=72 total=2400ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: WebP animado 72 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=72 / pil=72 115944B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: GIF preview 48 frames (holds combinados), duración 2400ms",
+      "ok": true,
+      "detail": "n=48/72 total=2400ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "failed: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: 180 fotogramas exportados",
+      "ok": true,
+      "detail": "180/180",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=92.0..94.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=0.29% max_step=3.08% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: APNG 180 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=180 total=6000ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: WebP animado 180 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=180 / pil=180 265838B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: GIF preview 176 frames (holds combinados), duración 6000ms",
+      "ok": true,
+      "detail": "n=176/180 total=6000ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "sleeping: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: 36 fotogramas exportados",
+      "ok": true,
+      "detail": "36/36",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: línea de suelo fija (anclaje)",
+      "ok": true,
+      "detail": "bottom=200..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=92.0..99.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=5.92% max_step=19.55% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: APNG 36 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=36 total=1200ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: WebP animado 36 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=36 / pil=36 58982B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: GIF preview 36 frames (holds combinados), duración 1200ms",
+      "ok": true,
+      "detail": "n=36/36 total=1200ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waving: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: 24 fotogramas exportados",
+      "ok": true,
+      "detail": "24/24",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: salto/trote con regreso a línea de suelo",
+      "ok": true,
+      "detail": "bottom=186..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=96.0..98.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=1.92% max_step=65.29% límite=8.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: APNG 24 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=24 total=800ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: WebP animado 24 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=24 / pil=24 40656B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: GIF preview 24 frames (holds combinados), duración 800ms",
+      "ok": true,
+      "detail": "n=24/24 total=800ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "jumping: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: 24 fotogramas exportados",
+      "ok": true,
+      "detail": "24/24",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: salto/trote con regreso a línea de suelo",
+      "ok": true,
+      "detail": "bottom=198..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=95.0..105.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=19.52% max_step=53.20% límite=24.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: APNG 24 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=24 total=800ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: WebP animado 24 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=24 / pil=24 40164B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: GIF preview 24 frames (holds combinados), duración 800ms",
+      "ok": true,
+      "detail": "n=24/24 total=800ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-right: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: 24 fotogramas exportados",
+      "ok": true,
+      "detail": "24/24",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: 192×208, alfa binario, paleta exacta, sin residuo, margen ≥2px",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: salto/trote con regreso a línea de suelo",
+      "ok": true,
+      "detail": "bottom=198..200",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: anclaje horizontal estable",
+      "ok": true,
+      "detail": "cx=87.0..97.0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: continuidad de bucle (último→primero)",
+      "ok": true,
+      "detail": "seam=19.52% max_step=53.20% límite=24.0%",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: APNG 24 frames exact 30 FPS",
+      "ok": true,
+      "detail": "n=24 total=800ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: APNG decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: WebP animado 24 frames exact 30 FPS lossless",
+      "ok": true,
+      "detail": "n=24 / pil=24 40136B fps=30.000 loop=0",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: WebP decodifica píxeles idénticos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: GIF preview 24 frames (holds combinados), duración 800ms",
+      "ok": true,
+      "detail": "n=24/24 total=800ms",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left: GIF con transparencia real",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "total de fotogramas 30 FPS renderizados",
+      "ok": true,
+      "detail": "732 fotogramas",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running-left es espejo exacto de running-right",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "idle 30 FPS en objetivo 4–6 s",
+      "ok": true,
+      "detail": "5.0 s",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "running 30 FPS en objetivo 2–3 s",
+      "ok": true,
+      "detail": "2.4 s",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "waiting 30 FPS = 3.0 s",
+      "ok": true,
+      "detail": "3.0 s",
+      "critical": true
+    },
+    {
+      "group": "30fps",
+      "name": "estados 30 FPS completos",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: carpeta existe",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: contiene solo pet.json + spritesheet.webp",
+      "ok": true,
+      "detail": "['pet.json', 'spritesheet.webp']",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: tamaños < 64 KB / 64 MB",
+      "ok": true,
+      "detail": "json=2262B webp=28534B",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: pet.json JSON válido",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: esquema pet.json compatible con Orca 1.4.312",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: 9 estados requeridos presentes",
+      "ok": true,
+      "detail": "faltan=[] total=9",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: filas 0–8 en orden canónico",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: duraciones objetivo (idle 4–6s, running 2–3s, waiting 3s)",
+      "ok": true,
+      "detail": "idle=5000ms running=2400ms waiting=3000ms",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: spritesheet 1536×1872 = 8×9 celdas de 192×208",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: alfa binario, sin residuo RGB, paleta exacta",
+      "ok": true,
+      "detail": "alpha=[0, 255] residuo=0 pal=True",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: esquinas transparentes",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: celdas usadas con margen ≥2px; celdas no usadas 100% transparentes; sin contaminación",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo.codex-pet: anclaje y línea de suelo consistentes por fila",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: carpeta existe",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: contiene solo pet.json + spritesheet.webp",
+      "ok": true,
+      "detail": "['pet.json', 'spritesheet.webp']",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: tamaños < 64 KB / 64 MB",
+      "ok": true,
+      "detail": "json=2322B webp=40742B",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: pet.json JSON válido",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: esquema pet.json compatible con Orca 1.4.312",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: 9 estados requeridos presentes",
+      "ok": true,
+      "detail": "faltan=[] total=9",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: filas 0–8 en orden canónico",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: duraciones objetivo (idle 4–6s, running 2–3s, waiting 3s)",
+      "ok": true,
+      "detail": "idle=5000ms running=2400ms waiting=3000ms",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: spritesheet 3072×3744 = 8×9 celdas de 384×416",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: alfa binario, sin residuo RGB, paleta exacta",
+      "ok": true,
+      "detail": "alpha=[0, 255] residuo=0 pal=True",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: esquinas transparentes",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: celdas usadas con margen ≥2px; celdas no usadas 100% transparentes; sin contaminación",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-hd.codex-pet: anclaje y línea de suelo consistentes por fila",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: carpeta existe",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: contiene solo pet.json + spritesheet.webp",
+      "ok": true,
+      "detail": "['pet.json', 'spritesheet.webp']",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: tamaños < 64 KB / 64 MB",
+      "ok": true,
+      "detail": "json=8714B webp=87978B",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: pet.json JSON válido",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: frame 96×104, fps=30, defaultAnimation=idle",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: 9 estados y filas 0–8 en orden canónico",
+      "ok": true,
+      "detail": "faltan=[] filas_ok=True total=9",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: clips completos a 30 FPS (33/33/34 ms, duración objetivo por estado)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: hoja WebP 14400×936 = 150×9 celdas de 96×104 (cabecera legible por Orca)",
+      "ok": true,
+      "detail": "header=(14400, 936) bytes=87978",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: reglas del importador Orca 1.4.312 (columns=150, rows=9, frames≤columns)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: WebP sin pérdida (VP8L/ALPH) y bajo límite de 64 MB",
+      "ok": true,
+      "detail": "87978B",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: alfa binario, sin residuo RGB, paleta exacta",
+      "ok": true,
+      "detail": "alpha=[0, 255] residuo=0 pal=True colores=42",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: esquinas transparentes",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: celdas usadas con margen ≥2px; no usadas 100% transparentes; sin contaminación",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: anclaje y línea de suelo consistentes (celda 96×100)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: celdas coinciden con los fotogramas 30 FPS exportados",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "orca30",
+      "name": "dist/gizmo-orca-30fps.codex-pet: running-left es espejo exacto de running-right (24 frames)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "HD sheet = standard ×2 nearest-neighbour (misma fuente lógica)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "bundle estándar cumple Codex 192×208 (1536×1872)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "bundle estándar declara frame 192×208 para que Orca use el manifiesto",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "running-left nativo = espejo exacto de running-right",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-idle-30fps.png (idle APNG 30 FPS)",
+      "ok": true,
+      "detail": "192×208 428366B frames=150",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-idle-30fps.webp (idle WebP animado 30 FPS)",
+      "ok": true,
+      "detail": "192×208 248912B frames=150",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-preview.gif (GIF de previsualización)",
+      "ok": true,
+      "detail": "460×500 973576B frames=149",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-spritesheet.png (spritesheet PNG estándar)",
+      "ok": true,
+      "detail": "1536×1872 102527B frames=1",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-spritesheet-hd.png (spritesheet PNG HD)",
+      "ok": true,
+      "detail": "3072×3744 201324B frames=1",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-spritesheet-orca-30fps.png (spritesheet PNG Orca 30 FPS)",
+      "ok": true,
+      "detail": "14400×936 390241B frames=1",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-idle-30fps.png idéntico a animations/apng/idle.png",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-idle-30fps.webp idéntico a animations/webp/idle.webp",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "bundle",
+      "name": "dist/gizmo-preview.gif 460×500, animado, loop infinito",
+      "ok": true,
+      "detail": "frames=149",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "dist/gizmo-all-30fps.png existe",
+      "ok": true,
+      "detail": "2211304B",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "dist/gizmo-all-30fps.webp existe",
+      "ok": true,
+      "detail": "1178458B",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "dist/gizmo-all-30fps.gif existe",
+      "ok": true,
+      "detail": "3242215B",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "dist/COMO-IMPORTAR.txt existe",
+      "ok": true,
+      "detail": "2288B",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "APNG todo-en-uno: 732 frames, 24400ms, 30.000 FPS, 192×208, loop infinito",
+      "ok": true,
+      "detail": "n=732 total=24400ms fps=30.000",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "APNG todo-en-uno contiene los 10 estados en orden (primero y último de cada uno)",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "WebP todo-en-uno: 732 frames, 24400ms, 30.000 FPS lossless",
+      "ok": true,
+      "detail": "n=732/732 total=24400ms fps=30.000 bytes=1178458",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "GIF todo-en-uno de respaldo: 698 frames, duración 24400ms, transparente",
+      "ok": true,
+      "detail": "n=698/732 total=24400ms",
+      "critical": true
+    },
+    {
+      "group": "allstates",
+      "name": "COMO-IMPORTAR.txt explica imagen única, bundle Orca reactivo y bundle Codex",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/index.html existe",
+      "ok": true,
+      "detail": "14074B",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/styles.css existe",
+      "ok": true,
+      "detail": "23530B",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/app.js existe",
+      "ok": true,
+      "detail": "32052B",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/data.js existe",
+      "ok": true,
+      "detail": "10241B",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/favicon.svg existe",
+      "ok": true,
+      "detail": "688B",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview sin URLs externas, CDNs ni @import",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "preview/data.js coherente con clips, manifest y assets locales",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "QA Playwright de la previsualización sin fallos",
+      "ok": true,
+      "detail": "38 checks, fallos=[]",
+      "critical": true
+    },
+    {
+      "group": "preview",
+      "name": "evidencias visuales de la preview capturadas",
+      "ok": true,
+      "detail": "faltan=[]",
+      "critical": true
+    },
+    {
+      "group": "repro",
+      "name": "render determinista del personaje base",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "repro",
+      "name": "render determinista de fotograma animado",
+      "ok": true,
+      "detail": "",
+      "critical": true
+    },
+    {
+      "group": "repro",
+      "name": "todos los artefactos coinciden con la instantánea de hashes",
+      "ok": true,
+      "detail": "833 archivos; problemas=[]",
+      "critical": true
+    },
+    {
+      "group": "upstream",
+      "name": "calm-pet-designer valida dist/gizmo.codex-pet",
+      "ok": true,
+      "detail": "PASS: C:\\Users\\usrTechsoft\\gizmo-pet\\dist\\gizmo.codex-pet (0 failure(s), 5 warning(s)) (avisos de movimiento calmado)",
+      "critical": true
+    },
+    {
+      "group": "upstream",
+      "name": "calm-pet-designer valida dist/gizmo-hd.codex-pet",
+      "ok": true,
+      "detail": "PASS: C:\\Users\\usrTechsoft\\gizmo-pet\\dist\\gizmo-hd.codex-pet (0 failure(s), 5 warning(s)) (avisos de movimiento calmado)",
+      "critical": true
+    },
+    {
+      "group": "deliverables",
+      "name": "todos los entregables principales existen",
+      "ok": true,
+      "detail": "faltan=[]",
+      "critical": true
+    }
+  ]
+}

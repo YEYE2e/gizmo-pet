@@ -1,0 +1,132 @@
+{
+  "id": "gizmo-hd",
+  "displayName": "Gizmo HD",
+  "description": "Gizmo, el adorable Mogwai de orejas enormes color durazno, pelaje marrón chocolate, mejillas y vientre crema esponjosos y grandes ojos marrón oscuro brillantes, en pixel art retro de 16 bits con animaciones expresivas. Versión HD (384×416) para Orca a tamaño 208 o 104.",
+  "spritesheetPath": "spritesheet.webp",
+  "frame": {
+    "width": 384,
+    "height": 416
+  },
+  "fps": 8,
+  "defaultAnimation": "idle",
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "frameDurationsMs": [
+        700,
+        260,
+        200,
+        140,
+        650,
+        280,
+        130,
+        2640
+      ]
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "frameDurationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "frameDurationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "waving": {
+      "row": 3,
+      "frames": 4,
+      "frameDurationsMs": [
+        190,
+        190,
+        190,
+        330
+      ]
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 8,
+      "frameDurationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "frameDurationsMs": [
+        350,
+        350,
+        350,
+        350,
+        350,
+        300,
+        250,
+        100
+      ]
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 6,
+      "frameDurationsMs": [
+        800,
+        150,
+        800,
+        630,
+        170,
+        450
+      ]
+    },
+    "running": {
+      "row": 7,
+      "frames": 8,
+      "frameDurationsMs": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ]
+    },
+    "review": {
+      "row": 8,
+      "frames": 6,
+      "frameDurationsMs": [
+        300,
+        300,
+        300,
+        300,
+        450,
+        350
+      ]
+    }
+  }
+}

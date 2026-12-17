@@ -1,0 +1,105 @@
+{
+  "canvas": [
+    96,
+    104
+  ],
+  "export_2x": [
+    192,
+    208
+  ],
+  "layers": [
+    {
+      "name": "body",
+      "file": "body.png",
+      "file_2x": "body@2x.png",
+      "description": "Torso marrón chocolate, vientre crema esponjoso con borde festoneado, pecho y hombros."
+    },
+    {
+      "name": "legs",
+      "file": "legs.png",
+      "file_2x": "legs@2x.png",
+      "description": "Piernas marrones cortas y patitas crema con tres dedos y almohadillas rosadas."
+    },
+    {
+      "name": "arms",
+      "file": "arms.png",
+      "file_2x": "arms@2x.png",
+      "description": "Brazos marrón chocolate y manitas crema con tres dedos orientados al antebrazo."
+    },
+    {
+      "name": "ear_left",
+      "file": "ear_left.png",
+      "file_2x": "ear_left@2x.png",
+      "description": "Oreja izquierda enorme: borde durazno, interior rosado/crema, pliegues y base de pelaje."
+    },
+    {
+      "name": "ear_right",
+      "file": "ear_right.png",
+      "file_2x": "ear_right@2x.png",
+      "description": "Oreja derecha enorme: borde durazno, interior rosado/crema, pliegues y base de pelaje."
+    },
+    {
+      "name": "head",
+      "file": "head.png",
+      "file_2x": "head@2x.png",
+      "description": "Cráneo marrón con copete, mejillas esponjosas crema, parches oculares claros, hocico durazno y llama frontal."
+    },
+    {
+      "name": "eyes",
+      "file": "eyes.png",
+      "file_2x": "eyes@2x.png",
+      "description": "Esclerótica, iris marrón oscuro cálido y anillo limbal, sin pupilas ni brillos."
+    },
+    {
+      "name": "pupils",
+      "file": "pupils.png",
+      "file_2x": "pupils@2x.png",
+      "description": "Pupilas oscuras y destellos blancos separados para animar la mirada."
+    },
+    {
+      "name": "eyelids",
+      "file": "eyelids.png",
+      "file_2x": "eyelids@2x.png",
+      "description": "Párpados cerrados de ejemplo con arco relajado y pestañas (parpadeo/duerme)."
+    },
+    {
+      "name": "mouth",
+      "file": "mouth.png",
+      "file_2x": "mouth@2x.png",
+      "description": "Nariz coral con brillo y fosas, filtro y boca según expresión (sonrisa suave neutra)."
+    },
+    {
+      "name": "shadows",
+      "file": "shadows.png",
+      "file_2x": "shadows@2x.png",
+      "description": "Oclusión ambiental interna (bajo mentón y costado del cuerpo)."
+    },
+    {
+      "name": "fur_details",
+      "file": "fur_details.png",
+      "file_2x": "fur_details@2x.png",
+      "description": "Trazos y matas de pelaje superpuestos en cabeza, hombros y vientre."
+    },
+    {
+      "name": "laptop",
+      "file": "laptop.png",
+      "file_2x": "laptop@2x.png",
+      "description": "Computadora portátil con pantalla terminal y cursor animado (estado running)."
+    }
+  ],
+  "z_order_reference": [
+    "body",
+    "legs",
+    "arms",
+    "ear_left",
+    "ear_right",
+    "head",
+    "eyes",
+    "pupils",
+    "eyelids",
+    "mouth",
+    "shadows",
+    "fur_details",
+    "laptop"
+  ]
+}

@@ -1,0 +1,41 @@
+GIZMO — CÓMO IMPORTAR (Orca 1.4.312 / Codex)
+==============================================
+
+1) SI EN ORCA SOLO VES EL DIÁLOGO «Pick pet» CON FILTRO «Pet image»
+   (ese diálogo acepta un único archivo de imagen: PNG/APNG, WebP, GIF)
+   ------------------------------------------------------------------
+   Elige:  dist/gizmo-all-30fps.png   (APNG recomendado: todos los estados)
+   o bien: dist/gizmo-all-30fps.webp  (WebP animado lossless)
+   o bien: dist/gizmo-all-30fps.gif   (GIF de respaldo)
+
+   Ese archivo contiene TODAS las animaciones en secuencia (idle, running,
+   waiting, review, failed, sleeping, waving, jumping, running-right,
+   running-left) a 30 FPS durante 24,4 s en bucle.
+   IMPORTANTE: al ser una imagen única, Orca la reproduce siempre en bucle
+   y NO cambia de estado según lo que hagan tus agentes.
+
+2) PARA QUE ORCA 1.4.312 CAMBIE DE ANIMACIÓN SEGÚN EL AGENTE (30 FPS reales)
+   ---------------------------------------------------------------------------
+   El diálogo «Pick pet / Pet image» NO sirve para esto. Usa el OTRO menú:
+   Menú Pet (barra de estado) -> Choose pet -> Import .codex-pet bundle…
+   (se abre un selector de carpeta titulado «Pick a .codex-pet bundle»).
+   Selecciona la CARPETA:  dist/gizmo-orca-30fps.codex-pet
+   (o el archivo pet.json que hay dentro).
+   Cierra Orca por completo y vuelve a abrirlo.
+   En Pet -> Choose pet elige «Gizmo 30 FPS» y pon Size en 210 px (≈2×) o
+   310 px (≈3×).
+   Estados que Orca 1.4.312 reproduce solo: idle, running, waiting, review,
+   jumping, running-right y running-left. waving/failed son para Codex.
+
+3) PARA CODEX (formato oficial 8×9, 192×208)
+   ------------------------------------------
+   Usa la CARPETA: dist/gizmo.codex-pet
+   (contiene pet.json + spritesheet.webp 1536×1872, 8 columnas × 9 filas).
+   Cópiala a tu carpeta de mascotas de Codex (por ejemplo ~/.codex/pets/gizmo)
+   y elige «Gizmo» en Settings -> Appearance -> Pets o con /pet.
+
+4) ARCHIVOS SUELTOS
+   -----------------
+   dist/gizmo-idle-30fps.png / .webp : solo idle en bucle (lo que ya probaste).
+   dist/gizmo-hd.codex-pet          : bundle 8×9 HD (384×416) para Orca/Codex.
+   dist/gizmo-spritesheet*.png      : hojas para inspección.

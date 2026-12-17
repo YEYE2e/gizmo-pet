@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local temp files and logs
+.tmp*
+*.log
+
+# Local research clones (not part of the project)
+references/calm-pets/
+references/orca-src/
+
+# OS / editors
+.DS_Store
+Thumbs.db
